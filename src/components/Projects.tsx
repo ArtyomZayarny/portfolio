@@ -34,7 +34,7 @@ const fallbackProjects: Project[] = [
       "A full-stack sushi-ordering app with server-side rendering, real-time order status over WebSockets, and an admin panel for menu management.",
     tags: ["Angular", "NestJS", "PostgreSQL"],
     category: ["All", "Web"],
-    url: "https://oishi-sushi.vercel.app",
+    url: "https://web-production-f62b1.up.railway.app/",
     gitUrl: "https://github.com/ArtyomZayarny/oishi-sushi",
     image: "/images/projects/oishi-sushi.png",
   },
